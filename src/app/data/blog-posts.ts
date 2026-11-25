@@ -8,6 +8,13 @@ interface BlogPost {
 // Newest first. Add an entry here whenever a new src/app/blog/<slug>/page.mdx is created.
 export const blogPosts: BlogPost[] = [
   {
+    title: "How to Register a Xianyu Account Outside China Using Alipay",
+    slug: "register-xianyu-account",
+    description:
+      "Xianyu (Goofish) keeps showing a login pop-up if you have no account. Here is the Alipay method that worked for me, with the common problems and a tip to get item links for Superbuy.",
+    date: "2026-11-24",
+  },
+  {
     title: "Download Netflix Video and Audio by Hand With the Browser and ffmpeg",
     slug: "netflix-download-ffmpeg",
     description:

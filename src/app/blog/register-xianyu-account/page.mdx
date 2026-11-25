@@ -1,0 +1,100 @@
+import { PostDate } from "../post-date";
+import { ArticleJsonLd } from "../article-json-ld";
+
+export const title = "How to Register a Xianyu Account Outside China Using Alipay";
+export const description =
+  "Xianyu (Goofish) keeps showing a login pop-up if you have no account. Here is the Alipay method that worked for me, with the common problems and a tip to get item links for Superbuy.";
+export const slug = "register-xianyu-account";
+export const date = "2026-11-24";
+
+export const metadata = {
+  title,
+  description,
+  keywords: [
+    "Xianyu account outside China",
+    "Goofish login",
+    "Alipay international phone number",
+    "Xianyu Superbuy link",
+    "buy from Xianyu",
+  ],
+  alternates: { canonical: `/blog/${slug}` },
+  openGraph: {
+    type: "article",
+    url: `https://www.diegochagas.com/blog/${slug}`,
+    title,
+    description,
+    publishedTime: date,
+    authors: ["https://www.diegochagas.com"],
+    images: ["https://www.diegochagas.com/blog/opengraph-image"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+  },
+};
+
+<ArticleJsonLd
+  title={title}
+  description={description}
+  slug={slug}
+  datePublished={date}
+/>
+
+# How to Register a Xianyu Account Outside China Using Alipay
+
+<PostDate date={date} />
+
+I wanted to open a Xianyu (Goofish) listing on Superbuy, but every button in the
+Xianyu app opened a login pop-up, and the website search wanted a login too.
+Xianyu normally needs Alipay and phone verification, and signing up with only
+an email usually fails. The method below worked for me. It follows this
+[Sugargoo guide](https://blog.sugargoo.com/register-xianyu-account/), which I
+summarized in my own words.
+
+## 1. Download Alipay
+
+Install the official **Alipay** app from the App Store or Google Play.
+
+## 2. Sign up with your international phone number
+
+Alipay accepts overseas numbers. Pick your country code, type your number and
+request the SMS code. If the code doesn't arrive, wait a minute: asking for
+too many codes causes a temporary block.
+
+## 3. Finish the basic setup
+
+After verifying the code, set a login password and fill in the basic profile
+details. You don't need full identity verification just to browse.
+
+## 4. Log in to Xianyu with Alipay
+
+Open Xianyu, choose to log in with Alipay and authorize the connection. That
+creates your Xianyu account. The same login works on the website: scan the QR
+code with the app, using the scan icon at the top left of the app's home page.
+
+## Common problems
+
+- **SMS code never arrives:** wait, switch between Wi-Fi and mobile data, or
+  try another number.
+- **"Account abnormal" or login block:** wait a few hours and keep using the
+  same network.
+- **Real-name verification:** not needed to browse, sometimes needed to
+  message sellers, and usually needed to pay.
+
+## Getting the item link for Superbuy
+
+Once you are logged in, open the listing, tap the share arrow and choose
+**复制链接** (copy link). Paste the `goofish.com/item?id=...` link into the
+Superbuy search bar.
+
+## Things to keep in mind
+
+Registering is only half of it. Alipay balance limits, sellers that don't ship
+abroad, the language barrier and scams are the real problems. If you only want
+to buy, a buying agent like Superbuy or Sugargoo lets you skip the Xianyu
+account: you paste the item link and they buy and ship it.
+
+Basic safety: check the seller's ratings, be suspicious of prices that look too
+good to be true, never pay outside the platform and ask for real photos of the
+product.
