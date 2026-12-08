@@ -34,7 +34,8 @@ export default function AboutMe() {
               Over the years, I have worked on numerous projects across the
               stack, most of them with React and Next.js on the front end and
               Node.js on the back end. Lately I also build AI-assisted tools:
-              local LLM stacks, MCP servers and agent automations.
+              local LLM stacks, MCP servers and agent automations, developed
+              day to day with Claude Code.
             </p>
             <Link
               id="curriculum-link"
