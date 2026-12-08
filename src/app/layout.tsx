@@ -7,14 +7,16 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.diegochagas.com"),
   title: {
-    default: "Diego Chagas | Senior React & Next.js Developer",
+    default: "Diego Chagas | Full-Stack Developer",
     template: "%s | Diego Chagas",
   },
   description:
-    "Senior React & Next.js developer with 9+ years of experience building web apps for Prudential, Petrobras, Shell, Carrefour and Nestlé. Open to freelance, contract and remote roles.",
+    "Full-stack developer (React, Next.js, TypeScript, Node.js) with 10 years of experience building web apps for Prudential, Petrobras, Shell, Carrefour and Nestlé. Open to freelance, contract and remote roles.",
   keywords: [
     "Diego Chagas",
+    "full-stack developer",
     "React developer",
+    "Node.js developer",
     "Next.js developer",
     "front-end developer",
     "freelance developer",
@@ -32,18 +34,18 @@ export const metadata: Metadata = {
     type: "website",
     url: "https://www.diegochagas.com",
     siteName: "Diego Chagas — Portfolio",
-    title: "Diego Chagas | Senior React & Next.js Developer",
+    title: "Diego Chagas | Full-Stack Developer",
     description:
-      "Senior React & Next.js developer with 9+ years of experience. Open to freelance, contract and remote roles.",
+      "Full-stack developer (React, Next.js, TypeScript, Node.js) with 10 years of experience. Open to freelance, contract and remote roles.",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
     site: "@diegorchagas",
     creator: "@diegorchagas",
-    title: "Diego Chagas | Senior React & Next.js Developer",
+    title: "Diego Chagas | Full-Stack Developer",
     description:
-      "Senior React & Next.js developer with 9+ years of experience. Open to freelance, contract and remote roles.",
+      "Full-stack developer (React, Next.js, TypeScript, Node.js) with 10 years of experience. Open to freelance, contract and remote roles.",
   },
   verification: {
     google: "MUF7DGGJNQ_QKJ_Fxyi8KaESXPy88_6ePXsz24CftFA",
@@ -67,9 +69,9 @@ const jsonLd = {
   alternateName: "Diego Rocha Chagas",
   url: "https://www.diegochagas.com",
   email: "mailto:drochachagas@gmail.com",
-  jobTitle: "Senior React/Next.js Developer",
+  jobTitle: "Full-Stack Developer",
   description:
-    "Senior front-end developer specializing in React, Next.js and TypeScript, working professionally since 2016.",
+    "Full-stack developer working with React, Next.js, TypeScript and Node.js, professionally since 2016. Also builds AI-assisted tools with local models.",
   nationality: "Brazilian",
   address: {
     "@type": "PostalAddress",

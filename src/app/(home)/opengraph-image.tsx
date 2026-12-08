@@ -2,7 +2,7 @@ import { ImageResponse } from 'next/og'
 
 export const runtime = 'edge'
 
-export const alt = 'Diego Chagas — Senior React & Next.js Developer'
+export const alt = 'Diego Chagas — Full-Stack Developer'
 export const size = {
   width: 1200,
   height: 630,
@@ -53,7 +53,7 @@ export default async function Image() {
               lineHeight: 1.1,
             }}
           >
-            Senior React & Next.js Developer
+            Full-Stack Developer
           </div>
           <div
             style={{

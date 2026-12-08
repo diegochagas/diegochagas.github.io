@@ -24,18 +24,17 @@ export default function AboutMe() {
               id="front-end-title"
               className="opacity-0 mt-0.5 md:mt-5 text-3xl sm:text-4xl md:text-7xl font-extrabold tracking-tighter"
             >
-              Senior React/Next.js Developer
+              Full-Stack Developer
             </h1>
             <p
               id="front-end-description"
               className="opacity-0 mt-2.5 md:mt-6 font-medium tracking-normal text-zinc-500 text-base xs:text-lg md:text-xl"
             >
-              I began my career as a professional web developer in March 2016,
-              specializing in web development. Over the years, I have worked on
-              numerous projects, gaining advanced expertise in front-end
-              development and intermediate proficiency in back-end development.
-              Many of my major projects have utilized React and Next.js
-              technologies.
+              I began my career as a professional web developer in March 2016.
+              Over the years, I have worked on numerous projects across the
+              stack, most of them with React and Next.js on the front end and
+              Node.js on the back end. Lately I also build AI-assisted tools:
+              local LLM stacks, MCP servers and agent automations.
             </p>
             <Link
               id="curriculum-link"

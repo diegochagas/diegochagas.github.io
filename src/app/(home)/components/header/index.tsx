@@ -122,7 +122,7 @@ export default function Header() {
             Diego Chagas
           </p>
           <p className="text-2xs uppercase font-bold tracking-[0.25em] leading-none whitespace-nowrap">
-            Front-End Developer
+            Full-Stack Developer
           </p>
         </div>
       </Link>
