@@ -10,4 +10,5 @@ export const menu: MenuProps[] = [
   { title: 'Skills', url: 'skills' },
   { title: 'Contact', url: 'contact' },
   { title: 'Blog', url: '/blog' },
+  { title: 'Restoration', url: 'https://restoration.diegochagas.com/' },
 ]

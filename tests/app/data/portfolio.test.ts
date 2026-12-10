@@ -10,7 +10,3 @@ test.each(portfolio.map((item, index) => [item.title, portfolio.length - 1 - ind
     expect(fs.existsSync(path.join(process.cwd(), "public", "portfolio", `banner${bannerIndex}.jpg`))).toBe(true);
   },
 );
-
-test("the restoration portfolio is linked", () => {
-  expect(portfolio.map((item) => item.url)).toContain("https://restoration.diegochagas.com/");
-});

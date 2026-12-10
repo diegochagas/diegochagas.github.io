@@ -8,12 +8,6 @@ interface Portfolio {
 
 export const portfolio: Portfolio[] = [
   {
-    title: "Comic restoration",
-    description: "Manga cleaning, lettering and restoration",
-    startYear: 2026,
-    url: "https://restoration.diegochagas.com/",
-  },
-  {
     title: "Prudential USA",
     description: "Health insurance market fullstack development",
     startYear: 2025,
