@@ -8,6 +8,12 @@ interface BlogPost {
 // Newest first. Add an entry here whenever a new src/app/blog/<slug>/page.mdx is created.
 export const blogPosts: BlogPost[] = [
   {
+    title: "Linking my comic restoration site from my personal web page",
+    slug: "linking-my-comic-restoration-site-from-my-personal",
+    description: "Small update on my personal web page.",
+    date: "2026-12-11",
+  },
+  {
     title: "How to Register a Xianyu Account Outside China Using Alipay",
     slug: "register-xianyu-account",
     description:

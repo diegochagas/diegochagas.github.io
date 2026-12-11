@@ -1,0 +1,49 @@
+import { PostDate } from "../post-date";
+import { ArticleJsonLd } from "../article-json-ld";
+
+export const title = "Linking my comic restoration site from my personal web page";
+export const description =
+  "Small update on my personal web page.";
+export const slug = "linking-my-comic-restoration-site-from-my-personal";
+export const date = "2026-12-11";
+
+export const metadata = {
+  title,
+  description,
+  alternates: { canonical: `/blog/${slug}` },
+  openGraph: {
+    type: "article",
+    url: `https://www.diegochagas.com/blog/${slug}`,
+    title,
+    description,
+    publishedTime: date,
+    authors: ["https://www.diegochagas.com"],
+    images: ["https://www.diegochagas.com/blog/opengraph-image"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+  },
+};
+
+<ArticleJsonLd
+  title={title}
+  description={description}
+  slug={slug}
+  datePublished={date}
+/>
+
+# Linking my comic restoration site from my personal web page
+
+<PostDate date={date} />
+
+Small update on my personal web page.
+
+I linked my comic restoration site from it. It lives on its own subdomain, restoration.diegochagas.com, so it was missing from my main page until now.
+
+First I added it to the portfolio grid, as one more card next to the other projects. Then I moved the link out of the grid and into the menu, so it sits in the navigation instead.
+
+Two commits, one small change, but now the restoration site can be found from my main page.
+
+[https://github.com/diegochagas/diegochagas.github.io](https://github.com/diegochagas/diegochagas.github.io)
