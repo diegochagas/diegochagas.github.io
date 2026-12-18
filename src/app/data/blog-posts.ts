@@ -8,6 +8,12 @@ interface BlogPost {
 // Newest first. Add an entry here whenever a new src/app/blog/<slug>/page.mdx is created.
 export const blogPosts: BlogPost[] = [
   {
+    title: "Diego Comics: page tools and Place script for comic scans",
+    slug: "diego-comics-page-tools-and-place-script-for",
+    description: "Diego Comics turns folders of comic scans into layered PSDs.",
+    date: "2026-12-18",
+  },
+  {
     title: "Linking my comic restoration site from my personal web page",
     slug: "linking-my-comic-restoration-site-from-my-personal",
     description: "Small update on my personal web page.",

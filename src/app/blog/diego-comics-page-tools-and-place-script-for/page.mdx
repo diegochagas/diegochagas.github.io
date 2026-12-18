@@ -1,0 +1,51 @@
+import { PostDate } from "../post-date";
+import { ArticleJsonLd } from "../article-json-ld";
+
+export const title = "Diego Comics: page tools and Place script for comic scans";
+export const description =
+  "Diego Comics turns folders of comic scans into layered PSDs.";
+export const slug = "diego-comics-page-tools-and-place-script-for";
+export const date = "2026-12-18";
+
+export const metadata = {
+  title,
+  description,
+  alternates: { canonical: `/blog/${slug}` },
+  openGraph: {
+    type: "article",
+    url: `https://www.diegochagas.com/blog/${slug}`,
+    title,
+    description,
+    publishedTime: date,
+    authors: ["https://www.diegochagas.com"],
+    images: ["https://www.diegochagas.com/blog/opengraph-image"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+  },
+};
+
+<ArticleJsonLd
+  title={title}
+  description={description}
+  slug={slug}
+  datePublished={date}
+/>
+
+# Diego Comics: page tools and Place script for comic scans
+
+<PostDate date={date} />
+
+Diego Comics turns folders of comic scans into layered PSDs. Pages get cleaned, repaired and translated with local AI, on PhotoCraft's engine. Lately I've been adding the tools to work on each page.
+
+Trim page cuts the cover, the scanner and the paper's edges off. Align page turns a crooked scan until a panel border is straight. Magic wand and Expand selection are in too.
+
+Place script now writes in the page's own text boxes. It keeps each text box's font and replaces doubled boxes.
+
+One detail for anyone working with big scans: covers of 14,000 px stay usable, and the app redraws less.
+
+Generative fill also works without an instruction now. It draws the missing part.
+
+[https://github.com/diegochagas/diego-comics](https://github.com/diegochagas/diego-comics)
